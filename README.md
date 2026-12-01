@@ -71,6 +71,8 @@ cargo clippy --all-targets -- -D warnings
 - You can remove its access at any time at https://myaccount.google.com/permissions. The connector then drops every token it issued for your account.
 - Report a security problem privately to security@modelbrain.net rather than in a public issue.
 
+If this is useful to you, a star on GitHub helps other people find it.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). "ModelBrain" is a trademark of Matthew Firth; the license covers the code, not the name or logo.
