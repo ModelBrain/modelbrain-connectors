@@ -1,5 +1,7 @@
 # ModelBrain free connectors
 
+[![ModelBrain/modelbrain-connectors MCP server](https://glama.ai/mcp/servers/ModelBrain/modelbrain-connectors/badges/score.svg)](https://glama.ai/mcp/servers/ModelBrain/modelbrain-connectors)
+
 Hosted, read-only MCP connectors from [ModelBrain](https://modelbrain.net/). Free for every account and every property.
 
 First connector: **ModelBrain Search Console** at `https://gsc.modelbrain.net/mcp`.
